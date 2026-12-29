@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Suck's chat commands</title>
+<meta name="description" content="Every command for Suck, the capybara on the Itsoktosuck stream.">
+<link rel="icon" href="icon.png">
+<meta property="og:title" content="What you can do with Suck">
+<meta property="og:description" content="Every command for the capybara on the Itsoktosuck stream.">
+<meta property="og:image" content="https://itsoktosuck.github.io/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#121015;--panel:#1c1822;--line:#352d40;--ink:#f6f3fa;--soft:#b9afc6;--violet:#6a2fc2;--lilac:#d3b5ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:dark;background:var(--bg);color:var(--ink);font:17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1080px;margin:0 auto;padding-inline:max(5vw,16px)}
+section{padding-block:clamp(36px,6vw,64px)}
+section+section{border-top:1px solid var(--line)}
+h1{font-weight:800;font-size:clamp(36px,7vw,52px);line-height:1.05;margin:0 0 16px;text-wrap:balance}
+h2{font-weight:800;font-size:28px;line-height:1.15;margin:0 0 6px}
+p{margin:0;max-width:60ch}h2+p{color:var(--soft);margin-bottom:26px}
+img{display:block;max-width:100%}
+button{font:600 16px/1.3 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--lilac);background:#2a2136;border:1px solid #493a5e;border-radius:8px;min-height:44px;padding:8px 14px;cursor:pointer;text-align:start;overflow-wrap:anywhere}
+button:hover{background:#382b49}button.ok{background:var(--lilac);color:#1b1026;border-color:var(--lilac)}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{background:var(--violet);overflow:hidden}
+header .in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:center}
+header p{font-size:19px;color:#f1e6ff}
+header .t{padding-block:48px}
+header img{width:min(100%,360px);justify-self:center;align-self:end;height:clamp(300px,42vw,430px);object-fit:cover;object-position:top}
+@media(max-width:560px){header .in{grid-template-columns:minmax(0,1fr);gap:0}header .t{padding-block:36px 8px}header img{height:290px;width:270px}}
+</style>
+<header><div class="in"><div class="t"><h1>What you can do with Suck</h1><p>Suck is the capybara on stream. Type any of these in Twitch chat and he’ll react. Tap an example to copy it.</p></div><img src="hero.webp" alt="Suck, a 3D capybara in a purple and black hoodie, waving"></div></header>
+
+<main>
+<style>
+.cmd{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cmd li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:18px;background:var(--panel);border-radius:14px;padding:16px 18px 16px 10px;align-items:center}
+.cmd img{height:148px;width:104px;object-fit:contain}
+.cmd h3{margin:0;font-size:22px;font-weight:800;line-height:1.2}
+.cmd p{color:var(--soft);margin:2px 0 12px}
+@media(max-width:760px){.cmd{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section><div class="in"><h2>Commands</h2><p>Free for everyone.</p>
+<ul class="cmd">
+<li><img src="pet.webp" alt=""><div><h3>!pet</h3><p>Pat his head. It cheers him up.</p><button>!pet Suck</button></div></li>
+<li><img src="hug.webp" alt=""><div><h3>!hug</h3><p>Give him a hug. Great when he’s grumpy.</p><button>!hug Suck</button></div></li>
+<li><img src="ask.webp" alt=""><div><h3>!ask</h3><p>Ask a question and he’ll check his 8-ball.</p><button>!ask will we win this one?</button></div></li>
+<li><img src="dance.webp" alt=""><div><h3>!dance</h3><p>He busts out his best moves.</p><button>!dance</button></div></li>
+<li><img src="sleep.webp" alt=""><div><h3>!sleep</h3><p>Send him off for a nap. Chatting wakes him up.</p><button>!sleep</button></div></li>
+<li><img src="chonk.webp" alt=""><div><h3>!chonk</h3><p>See how round he is and what mood he’s in.</p><button>!chonk</button></div></li>
+</ul></div></section>
+
+<style>
+.feed{background:var(--violet)}.feed .in{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:32px;align-items:center}
+.feed img{height:280px;object-fit:contain}.feed h2+p{color:#f1e6ff;margin-bottom:18px}
+.feed dl{margin:0;display:grid;gap:14px}.feed dt{font-weight:800;font-size:19px}.feed dd{margin:0;color:#f1e6ff}
+.feed button{background:#331163;border-color:#331163;color:#fff;margin-top:8px}.feed button.ok{background:#fff;color:#331163}
+@media(max-width:560px){.feed .in{grid-template-columns:minmax(0,1fr);gap:16px}.feed img{height:210px}}
+</style>
+<section class="feed"><div class="in"><img src="feed.webp" alt="Suck eating a slice of watermelon"><div><h2>Feed him with Bits</h2><p>A snack costs 50 Bits, and he gets rounder with each one. At 20 snacks he reaches maximum chonk, then starts over.</p>
+<dl><div><dt>Feed Suck Power-up</dt><dd>Open the Bits menu in chat and pick Feed Suck.</dd></div>
+<div><dt>Or cheer</dt><dd>Every 50 Bits in a cheer is one snack.</dd><dd><button>Cheer50</button></dd></div></dl></div></div></section>
+
+<style>
+.fits{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-bottom:44px}
+.fits button,.hoods button{width:100%;display:grid;justify-items:center;gap:8px;text-align:center;padding:12px 6px;font-size:15px;background:var(--panel);border-color:var(--panel)}
+.fits button:hover,.hoods button:hover{background:#2a2136}.fits button.ok,.hoods button.ok{background:var(--lilac)}
+.fits img{height:150px;object-fit:contain}
+.hoods{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px}
+.hoods i{width:40px;height:40px;border-radius:50%;border:2px solid #ffffff40}
+@media(max-width:860px){.fits{grid-template-columns:repeat(3,minmax(0,1fr))}.hoods{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:560px){.hoods{grid-template-columns:repeat(2,minmax(0,1fr))}.fits button{font-size:13px}.fits img{height:120px}}
+</style>
+<section><div class="in"><h2>Change his outfit</h2><p>He keeps it on until someone changes it or the stream ends.</p><div class="fits" id="fits"></div>
+<h2>Change his hoodie color</h2><p>Goes with any outfit.</p><div class="hoods" id="hoods"></div></div></section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,72px)}
+.say{display:flex;flex-wrap:wrap;gap:10px}
+.emo{margin:0}.emo div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-top:1px solid var(--line)}
+.emo dt{font-weight:600}.emo dd{margin:0;color:var(--soft);text-align:end}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section><div class="in two"><div><h2>Talk to him</h2><p>Say his name and he’ll answer. Ask him a question and he’ll check the 8-ball.</p><div class="say"><button>Hey Suck!</button><button>Thanks Suck</button><button>Suck, are we good at this?</button></div></div>
+<div><h2>Emotes he copies</h2><p>Post one in chat and he’ll act it out.</p><dl class="emo"><div><dt>itsok2Hi</dt><dd>Waves</dd></div><div><dt>itsok2Love</dt><dd>Holds up a heart</dd></div><div><dt>itsok2Vibe</dt><dd>Vibes in headphones</dd></div><div><dt>itsok2Sad</dt><dd>Cries</dd></div><div><dt>itsok2Angry</dt><dd>Throws a tantrum</dd></div></dl></div></div></section>
+</main>
+
+<style>footer{background:#0b0a0d;color:var(--soft);padding-block:28px;font-size:15px}footer .in{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between}footer a{color:var(--lilac)}</style>
+<footer><div class="in"><p>If he doesn’t react, wait a minute or two and try again. Commands have a short cooldown.</p><a href="https://www.twitch.tv/itsoktosuck">twitch.tv/itsoktosuck</a></div></footer>
+<div id="said" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></div>
+<script>{
+const id=i=>document.getElementById(i);
+id('fits').innerHTML=[['shades','Sunglasses'],['santa','Santa hat'],['party','Party hat'],['crown','Crown'],['hood','Hood up'],['none','Nothing extra']].map(([k,n])=>`<button data-c="!outfit ${k}"><img src="${k}.webp" alt="${n}">!outfit ${k}</button>`).join('');
+id('hoods').innerHTML=Object.entries({purple:'#8b3fe0',black:'#26222c',red:'#cf2f3a',blue:'#3a6be0',green:'#35a552',pink:'#ec6fb4',orange:'#ee7f26',teal:'#1fa9a5'}).map(([k,c])=>`<button data-c="!hoodie ${k}"><i style="background:${c}"></i>!hoodie ${k}</button>`).join('');
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||b.classList.contains('ok'))return;
+ const t=b.dataset.c||b.textContent,old=b.innerHTML;
+ try{await navigator.clipboard.writeText(t);}catch{return;}
+ b.style.minWidth=b.offsetWidth+'px';b.style.minHeight=b.offsetHeight+'px';b.classList.add('ok');b.textContent='Copied';id('said').textContent='Copied '+t;
+ setTimeout(()=>{b.innerHTML=old;b.classList.remove('ok');b.style.minWidth=b.style.minHeight='';},1200);});
+}</script></body></html>
